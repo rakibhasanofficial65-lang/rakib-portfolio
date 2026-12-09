@@ -140,7 +140,7 @@ $siteName = $get('site_name', 'MD Rakib Hasan');
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="style.css?v=5">
+<script src="/script.js?v=6"></script>
 </head>
 
 <body>
@@ -208,9 +208,11 @@ $siteName = $get('site_name', 'MD Rakib Hasan');
         </div>
     </div>
 
-    <div class="hero-visual">
-        <div class="photo-frame">
-            <img src="<?= h($profile) ?>" alt="MD Rakib Hasan">
+  <?php
+$profile = '/css/image/me.jpeg';
+?>
+
+<img src="<?= h($profile) ?>" alt="MD Rakib Hasan">
         </div>
 
         <div class="float-card">
