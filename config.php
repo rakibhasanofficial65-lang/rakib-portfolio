@@ -76,8 +76,8 @@ try {
             );
         }
 
-        $options[PDO::MYSQL_ATTR_SSL_CA] = $caFile;
-        $options[PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT] = true;
+$options[\Pdo\Mysql::ATTR_SSL_CA] = $caFile;
+$options[\Pdo\Mysql::ATTR_SSL_VERIFY_SERVER_CERT] = true;
     }
 
     $pdo = new PDO(
